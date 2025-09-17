@@ -10,7 +10,7 @@
 // ======================
 const CONFIG = {
     validUsers: {
-        "alejandroariasdm@gmail.com": "Alejandro Arias",
+        "alejandroarias.dm@gmail.com": "Alejandro Arias",
         "cacholeo@gmail.com": "Leandro Paryszewski"
     },
     validPassword: "LeoPary",
@@ -150,5 +150,5 @@ function updateCountdown() {
     }
 
     const dias = Math.floor(diff / (1000 * 60 * 60 * 24));
-    DOM.countdownMsg.innerHTML = `⏳ Faltan <strong>${dias}</strong> días para el concierto`;
+    DOM.countdownMsg.innerHTML = `⏳ Faltan <strong>${dias}</strong> días para el concierto de LINKIN PARK`;
 }
