@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso Exclusivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fondo de estrellas -->
+    <div class="stars" id="stars" aria-hidden="true"></div>
+
+    <div class="container" id="main-container">
+        <h1>🔐 Acceso Restringido</h1>
+
+        <form id="login-form" novalidate>
+            <div class="form-group">
+                <label for="email">Usuario</label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    placeholder="Ingresa tu email" 
+                    autocomplete="username" 
+                    required
+                    aria-describedby="email-error">
+            </div>
+            <div class="form-group">
+                <label for="password">Contraseña</label>
+                <input 
+                    type="password" 
+                    id="password" 
+                    placeholder="••••••••" 
+                    autocomplete="current-password" 
+                    required
+                    aria-describedby="password-error">
+            </div>
+            <button type="submit">ACCEDER</button>
+            <p class="error" id="error-msg" role="alert">Credenciales inválidas</p>
+        </form>
+
+        <div class="countdown-container" id="countdown-container" aria-live="polite">
+            <div class="user-name" id="user-name"></div>
+            <div class="logo-container" id="logo-container" aria-hidden="true">
+                <img 
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Linkin_Park_logo_2024.svg/2048px-Linkin_Park_logo_2024.svg.png" 
+                    alt="Logo de Linkin Park"
+                    loading="lazy">
+            </div>
+            <div class="countdown" id="countdown-msg"></div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
